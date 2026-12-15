@@ -1,5 +1,4 @@
 @extends('layouts.app')
-
 @section('content')
     <h1 class="h3">Empleats @isset($departament) de {{ $departament->value }} @endisset</h1>
     <p class="text-muted">{{ $empleats->count() }} empleats</p>
